@@ -1080,7 +1080,6 @@ main hr {
 }
 /* =========================
    Internship announcement banner
-   Loaded after styles.css
    ========================= */
 
 .offer-banner {
@@ -1137,13 +1136,7 @@ main hr {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: #5eead4;
-  animation: offer-pulse 2s ease-out infinite;
-}
-
-@keyframes offer-pulse {
-  0%   { box-shadow: 0 0 0 0 rgba(94, 234, 212, 0.7); }
-  100% { box-shadow: 0 0 0 0.6rem rgba(94, 234, 212, 0); }
+  background: #f87171;
 }
 
 .offer-title {
@@ -1209,10 +1202,6 @@ main hr {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .offer-dot {
-    animation: none;
-  }
-
   .offer-btn {
     transition: none;
   }
